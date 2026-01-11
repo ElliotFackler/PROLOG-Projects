@@ -1,0 +1,9 @@
+
+firstPair([A,A|_]).
+
+
+del3([A,B,C|D],[A,B|D]).
+
+prefix([],_).
+prefix([A|B], [A|BB]):-
+    prefix(B, BB).
